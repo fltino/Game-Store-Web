@@ -1,0 +1,99 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a; /* Dark background */
+    color: white; /* White text for contrast */
+    padding: 20px;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #ff4d4d; /* Red color on hover */
+}
+
+/* Message box */
+.message {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Transaction Details Styling */
+.transaction-details {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.transaction-details h2 {
+    color: #ff4d4d;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.transaction-details ul {
+    list-style-type: none;
+    padding: 0;
+    font-size: 18px;
+}
+
+.transaction-details li {
+    margin: 10px 0;
+}
+
+.transaction-details li strong {
+    color: #ff4d4d;
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+footer .btn-back {
+    background-color: #ff4d4d; /* Red background */
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+footer .btn-back:hover {
+    background-color: #e60000; /* Darker red on hover */
+}

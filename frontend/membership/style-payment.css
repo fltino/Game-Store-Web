@@ -1,0 +1,89 @@
+/* Umum untuk container transaksi */
+.transaction-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease-in-out;
+    background: #fff;
+}
+
+/* Animasi untuk memunculkan container */
+.transaction-container {
+    transform: translateY(-20px);
+    opacity: 0;
+    animation: slideIn 0.5s forwards;
+}
+
+/* Animasi untuk efek muncul dari atas */
+@keyframes slideIn {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Styling untuk transaksi sukses */
+.transaction-container.success {
+    background: linear-gradient(135deg, #e0f7e9, #b2f2b7);
+    border: 1px solid #66bb6a;
+    color: #388e3c;
+}
+
+/* Styling untuk transaksi gagal */
+.transaction-container.error {
+    background: linear-gradient(135deg, #fde0e0, #f8bbd0);
+    border: 1px solid #f44336;
+    color: #d32f2f;
+}
+
+/* Heading */
+.transaction-container h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 15px;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+/* Paragraph untuk deskripsi */
+.transaction-container p {
+    font-size: 20px;
+    margin: 10px 0 20px;
+    line-height: 1.5;
+    color: inherit;
+}
+
+/* Tombol kembali */
+.transaction-container .btn-back {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color: #1976d2;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Efek hover untuk tombol kembali */
+.transaction-container .btn-back:hover {
+    background-color: #1565c0;
+    transform: scale(1.05);
+}
+
+/* Efek hover pada header */
+.transaction-container.success h2,
+.transaction-container.error h2 {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Efek bayangan pada teks untuk kesan lebih dalam */
+.transaction-container p {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+}

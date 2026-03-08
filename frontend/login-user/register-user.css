@@ -1,0 +1,110 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f13 0%, #0d1a30 100%);
+}
+
+.box {
+  width: 90%;
+  max-width: 380px;
+  padding: 40px 35px;
+  background: #1a1a24;
+  border: 1px solid #2e2e3e;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.box h1 {
+  margin-bottom: 8px;
+  font-size: 26px;
+  color: #e8e8f0;
+  font-weight: 700;
+}
+
+.box .subtitle {
+  color: #8888aa;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.box .form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.box .form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 7px;
+  color: #8888aa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.box .form-group input {
+  width: 100%;
+  padding: 12px 15px;
+  background: #22222f;
+  border: 1px solid #2e2e3e;
+  border-radius: 9px;
+  font-size: 14px;
+  color: #e8e8f0;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box .form-group input:focus {
+  outline: none;
+  border-color: #4da6ff;
+  box-shadow: 0 0 0 3px rgba(77, 166, 255, 0.15);
+}
+
+.box button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #4da6ff, #6ec0ff);
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 9px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(77, 166, 255, 0.35);
+  letter-spacing: 0.5px;
+}
+
+.box button:hover {
+  background: linear-gradient(135deg, #3a8fe0, #5aaee0);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(77, 166, 255, 0.45);
+}
+
+.box p {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #8888aa;
+}
+
+.box p a {
+  color: #4da6ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.box p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .box {
+    padding: 30px 20px;
+  }
+}

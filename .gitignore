@@ -1,0 +1,23 @@
+# Database
+*.sql
+*.sqlite
+
+# Uploads (file gambar user)
+uploads/
+backend/uploads/
+frontend/upload/
+
+# Environment & config sensitif
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

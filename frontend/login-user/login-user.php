@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="register-user.css" />
+</head>
+
+<body>
+  <div class="box">
+    <h1>Login</h1>
+    <form action="../../backend/proses-log-user.php" method="POST">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+      <button type="submit">Login</button>
+      <p>
+        Belum punya akun?
+        <a href="register-user.php">Register</a>
+      </p>
+    </form>
+  </div>
+</body>
+
+</html>
